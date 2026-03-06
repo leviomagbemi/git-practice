@@ -1,12 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Git</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <h1>Git Practice</h1>
-  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi nostrum maiores aliquid quibusdam fuga eveniet cumque libero, perferendis labore eaque sequi quae molestiae sunt obcaecati error necessitatibus officiis esse alias provident tenetur voluptas cupiditate laborum voluptatum. Ipsa esse tempora quam eum recusandae quaerat inventore, magni laboriosam! Maxime consequatur earum aliquam?</p>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <h1>Git</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#documentation">Documentation</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="hero">
+      <div class="container">
+        <h2>Git is a free and open source distributed version control system designed to handle everything from small to
+          very large projects with speed and efficiency.</h2>
+        <p>Git is easy to learn and has a tiny footprint with lightning fast performance. It outclasses SCM tools like
+          Subversion, CVS, Perforce, and ClearCase with features like cheap local branching, convenient staging areas,
+          and multiple workflows.</p>
+        <a href="#downloads" class="btn">Download Git</a>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container">
+        <h3>About Git</h3>
+        <p>Git is a distributed version control system that tracks changes in any set of computer files, usually used
+          for coordinating work among programmers collaboratively developing source code during software development.
+          Its goals include speed, data integrity, and support for distributed, non-linear workflows.</p>
+      </div>
+    </section>
+    <section id="documentation">
+      <div class="container">
+        <h3>Documentation</h3>
+        <p>Learn how to use Git with our comprehensive documentation, including tutorials, reference manuals, and
+          guides.</p>
+        <ul>
+          <li><a href="#">Getting Started</a></li>
+          <li><a href="#">User Manual</a></li>
+          <li><a href="#">Reference</a></li>
+        </ul>
+      </div>
+    </section>
+    <section id="downloads">
+      <div class="container">
+        <h3>Downloads</h3>
+        <p>Download the latest version of Git for your platform.</p>
+        <div class="download-links">
+          <a href="#" class="btn">Windows</a>
+          <a href="#" class="btn">macOS</a>
+          <a href="#" class="btn">Linux</a>
+        </div>
+      </div>
+    </section>
+    <section id="community">
+      <div class="container">
+        <h3>Community</h3>
+        <p>Join the Git community to contribute, ask questions, and share knowledge.</p>
+        <ul>
+          <li><a href="#">Mailing Lists</a></li>
+          <li><a href="#">IRC</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+    <section id="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h3>Subscribe to Our Newsletter</h3>
+          <p>Get the latest Git updates, tips, and best practices delivered to your inbox.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+          <p class="newsletter-message" id="newsletterMessage"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Git. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="main.js"></script>
 </body>
+
 </html>
